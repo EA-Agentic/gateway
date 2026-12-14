@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/6a6db900e01502752e44572762f61c670ce2c71f/docs/plan/ecosystem/readmes/gateway/assets/hero.svg" alt="AI Gateway — Governed connectivity for models, tools and agents." width="100%" />
+<img src="assets/hero.svg" alt="AI Gateway — Governed connectivity for models, tools and agents." width="100%" />
 
 [EA Agentic Platform](https://github.com/EA-Agentic/platform) · [Architecture](#architecture) · [Roadmap](#roadmap) · [Contributing](#contributing-and-collaboration)
 
@@ -24,7 +24,7 @@ Fragmented systems can obscure ownership, provenance, lifecycle and authority. R
 
 ## Architecture
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/6a6db900e01502752e44572762f61c670ce2c71f/docs/plan/ecosystem/readmes/gateway/assets/architecture.svg" alt="AI Gateway conceptual architecture" width="100%" />
+<img src="assets/architecture.svg" alt="AI Gateway conceptual architecture" width="100%" />
 
 Route selection is not permission. Owns only the gateway's transport state, never native Agent execution, task status, budget reservation or IdP. Verify audience, endpoint allowlist, actual tool invocation and network/egress policy; credential store references only; enforce quota before dispatch.
 
