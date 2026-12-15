@@ -51,7 +51,7 @@ Separation gate: Independent client + Company integration; version-pinned provid
 
 | Product | Mission | Current status |
 |---|---|---|
-| [Agentic Company](https://github.com/EA-Agentic/company) | Build and run | Namespace pointer; canonical alpha |
+| [Agentic Company](https://github.com/EA-Agentic/company) | Build and run | Canonical application repository; alpha |
 | [Security Fabric](https://github.com/EA-Agentic/security-fabric) | Secure and govern | Concept only |
 | [AI Gateway](https://github.com/EA-Agentic/gateway) | Connect and route | Concept only |
 | [Context Engine](https://github.com/EA-Agentic/context-engine) | Remember and reason | Concept only |
@@ -61,8 +61,8 @@ Each product is intended to be useful independently. Native integrations use ver
 
 ## Contributing and collaboration
 
-Review the [canonical ecosystem plan](https://github.com/ehsanasadi72/agentic-company/blob/develop/docs/plan/ecosystem/README.md), [integration contracts](https://github.com/ehsanasadi72/agentic-company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) and [separation roadmap](https://github.com/ehsanasadi72/agentic-company/blob/develop/docs/plan/ecosystem/SEPARATION_ROADMAP.md). Propose focused changes with a source-backed design, ownership, failure/security and migration considerations. This namespace does not create a new development backlog. No partnership, funding, release or validated integration is claimed. New source licensing must be recorded before implementation publication.
+Review the [canonical ecosystem plan](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/README.md), [integration contracts](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) and [separation roadmap](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/SEPARATION_ROADMAP.md). Propose focused changes with a source-backed design, ownership, failure/security and migration considerations. This namespace does not create a new development backlog. No partnership, funding, release or validated integration is claimed. New source licensing must be recorded before implementation publication.
 
 ---
 
-Canonical documentation source: [6a6db900e015](https://github.com/ehsanasadi72/agentic-company/tree/6a6db900e01502752e44572762f61c670ce2c71f/docs/plan/ecosystem/readmes/gateway).
+Canonical documentation source: [4220f0b115e5](https://github.com/EA-Agentic/company/tree/4220f0b115e581ede9df18ed4f82e071c3d5074e/docs/plan/ecosystem/readmes/gateway).
