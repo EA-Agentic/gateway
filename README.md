@@ -16,7 +16,7 @@ If the gateway cannot confirm delivery, it should record the outcome as unknown.
 
 ## Architecture
 
-<img src="assets/map.svg" alt="AI Gateway · Route revision · Application · Grants scope · Model endpoint · Inference · MCP endpoint · Scoped read · Receipt · Route + outcome" width="100%" />
+<img src="assets/map.svg" alt="A proposed gateway routes a scoped call to a model or MCP tool. The app checks uncertain outcomes before retrying." width="100%" />
 
 ### Which requests can be routed?
 
@@ -59,4 +59,4 @@ Share a timeout trace with credentials removed and describe which outcome you co
 
 [EA Agentic](https://github.com/EA-Agentic) · [Integration contracts](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) · [Earlier overview](https://github.com/EA-Agentic/company/blob/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/gateway/README.md)
 
-Canonical documentation source: [f4119af12fe0](https://github.com/EA-Agentic/company/tree/f4119af12fe024ec48886a6790f63cad65635052/docs/plan/ecosystem/readmes/gateway).
+Canonical documentation source: [7618e4e565f1](https://github.com/EA-Agentic/company/tree/7618e4e565f1768dae7504115897793375c7948c/docs/plan/ecosystem/readmes/gateway).
