@@ -34,7 +34,7 @@ Pin a model endpoint and a scoped MCP read. Repeat both from Company and a secon
 
 ## Roadmap
 
-<img src="assets/plan.svg" alt="01 — Compare routing engines, 02 — Test a model and MCP read, 03 — Evaluate A2A support" width="100%" />
+<img src="assets/plan.svg" alt="01 — Compare routers — Replay the same request on each. 02 — Check model and MCP calls — Trace a reply and a timeout. 03 — Evaluate A2A support — Test a handoff between agents." width="100%" />
 
 [Full plan and acceptance criteria](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/SEPARATION_ROADMAP.md) · Stages depend on verification. Release dates are open.
 
@@ -59,4 +59,4 @@ Share a timeout trace with credentials removed and describe which outcome you co
 
 [EA Agentic](https://github.com/EA-Agentic) · [Integration contracts](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) · [Earlier overview](https://github.com/EA-Agentic/company/blob/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/gateway/README.md)
 
-Canonical documentation source: [7618e4e565f1](https://github.com/EA-Agentic/company/tree/7618e4e565f1768dae7504115897793375c7948c/docs/plan/ecosystem/readmes/gateway).
+Canonical documentation source: [45978ce95293](https://github.com/EA-Agentic/company/tree/45978ce952933130f5965ee01f01c8b5adddf3ba/docs/plan/ecosystem/readmes/gateway).
